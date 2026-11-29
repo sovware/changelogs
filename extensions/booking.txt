@@ -1,6 +1,16 @@
 Booking (Reservation & Appointment)
 =====================================
 
+-- Version 3.3, Nov 29, 2026
+=====================================
+-- Add: Optional Appointment Date search filter for scheduled services that checks open slots and remaining capacity.
+-- Fix: Sidebar booking review and localization of displayed dates and slot duration labels.
+-- Fix: Per-guest totals in review and checkout. Existing bookings resume the original pending WooCommerce order.
+-- Fix: Guest counts in the owner and customer dashboards.
+-- Fix: Settings error when Events and Listings with Map are active together.
+-- Change: Include the compiled RTL stylesheet in the installable ZIP.
+-- Compatibility: Requires PHP 7.4 or newer and a compatible Directorist Core version. Existing Directorist Core activation and Booking MCP compatibility limits remain on WordPress 5.0–5.2.
+
 -- Version 3.1.2, Nov 11, 2026
 =====================================
 -- Add: Booking MCP tools for queries, quotes, settings, and booking operations.
