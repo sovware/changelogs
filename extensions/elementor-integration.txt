@@ -2,6 +2,12 @@ Directorist - Elementor Integration
 
 =====================================
 
+-- Version 1.0.5, Nov 29, 2026
+=====================================
+-- Fixed: Elementor website imports now resume from the last saved checkpoint after a timeout or temporary request failure.
+-- Improved: Import progress is saved incrementally. If a checkpoint can’t be saved, the import stops safely.
+-- Improved: The importer rejects incomplete or incompatible saved jobs and handles jobs created before a rollback more reliably.
+
 -- Version 1.0.4, Nov 24, 2026
 =====================================
 -- Report unavailable custom post types only when the kit contains content for them or has no explicit inventory.
