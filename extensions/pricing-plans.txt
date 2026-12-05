@@ -1,6 +1,16 @@
 Pricing Plans
 =====================================
 
+-- Version 4.3.1, Dec 05, 2026
+=====================================
+-- Add : An optional setting that exempts administrators' own listings from pricing plans.
+-- Improve : Apply currency conversion to plan checkout totals, including taxes, prorated charges, and recurring billing amounts.
+-- Fix : Enforce plan limits and category exclusions when listings are submitted or edited.
+-- Fix : Pay Now, resuming pending orders, and checkout for claimed listings.
+-- Fix : Preserve purchased time when switching paid plans and correct quota handling when fallback plans activate.
+-- Fix : Correct featured-listing permissions and attribute verified Apple in-app purchases to the proper payment gateway.
+-- Update : Pricing Plans 4.3.1 requires Directorist 8.12.3 or later.
+
 -- Version 4.3.0, Nov 04, 2026
 =====================================
 -- Add : Directorist MCP integration for browsing and managing plans, viewing packages, and assigning or renewing listing plans.
