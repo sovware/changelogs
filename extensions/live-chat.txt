@@ -14,9 +14,9 @@ Live Chat
 -- Fix : Kept failed messages available for retry and prevented duplicate messages when retrying a send.
 -- Fix : Fixed translation of chat notification email subjects.
 -- Maintenance : Reduced database queries when loading dashboard chat history by fetching message metadata in batches.
-=====================================
 
 -- Version 2.4.1, Jan 05, 2026
+=====================================
 -- Version update
 -- Fixed notification email on user sending issue
 =====================================
