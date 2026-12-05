@@ -1,5 +1,21 @@
 Live Chat
 =====================================
+-- Version 2.5.1, Dec 06, 2026
+=====================================
+-- Add : Added compatibility with Directorist Pricing Plans v4.
+-- Add : Added private conversations with listing authors, with replies available from the dashboard Chat tab.
+-- Add : Added the directorist_render_live_chat() helper so integrations can render Live Chat for a specific listing.
+-- Change : Set the minimum supported Directorist version to 8.8.0 and added an admin notice for older versions.
+-- Change : Switched listing chat updates to WordPress AJAX so messages can refresh without the external socket service.
+-- Fix : Restored the chat widget for eligible visitors on single listing pages.
+-- Fix : Preserved the provider profile as the return destination when visitors sign in or register from Live Chat.
+-- Fix : Restored older dashboard conversations and kept message history and replies tied to the selected participant.
+-- Fix : Fixed dashboard conversation refreshes, unread counts, and typing indicators.
+-- Fix : Kept failed messages available for retry and prevented duplicate messages when retrying a send.
+-- Fix : Fixed translation of chat notification email subjects.
+-- Maintenance : Reduced database queries when loading dashboard chat history by fetching message metadata in batches.
+=====================================
+
 -- Version 2.4.1, Jan 05, 2026
 -- Version update
 -- Fixed notification email on user sending issue
