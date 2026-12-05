@@ -1,5 +1,14 @@
 Claim Listing
 =====================================
+-- Version 2.6.3, Dec 05, 2026
+=====================================
+-- Fix: Restored WooCommerce pricing plans for listing claims.
+-- Fix: Restored the Claim section on single listings.
+-- Fix: Fixed listing saves and native claim handling on sites with MyISAM tables.
+-- Fix: Showed login and registration links on guest claim cards and reserved Claim Now for signed-in users.
+-- Fix: Deferred paid claim processing until the order transaction commits.
+-- Fix: Fixed ownership transfer, plan assignment, and checkout for plan-backed claims.
+
 -- Version 2.6.2, Nov 11, 2026
 =====================================
 -- Add: Claim Listing MCP operations and settings access, plus a reusable claim form helper.
