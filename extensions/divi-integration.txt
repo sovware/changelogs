@@ -7,6 +7,25 @@ Directorist - Divi Integration
 -- Keep the Homepage Search category field steady while the page loads: show the field placeholder from the first paint and match the final text and dropdown arrow position.
 -- Add a sans-serif fallback font to Homepage Search fields so their text no longer flashes in a serif font while the web font loads.
 
+-- Version 1.1.12, November 30, 2026
+=====================================
+-- Add the FormGent Page Form module for pages and Divi Theme Builder layouts, with a read-only preview, spacious fields and sizing controls. Add a native Inline layout so mobile newsletter forms keep their labels visible.
+-- Add a native dialog mode to Universal Search with live results, matching category tabs, a results hero layout, reusable listing cards in result groups, configurable group spacing, an All Results view that groups distinct matches, and results that appear while typing on phones.
+-- Add an Editorial layout to the Add Listing form with refined General Information, contact, Business Hours, Social Network, Location, image, finish and submit steps. Track and focus form sections as visitors move through the form.
+-- Show pricing intervals on Add Listing plans. Add expanded plan cards with highlights, a corrected stacked card gap and sizing controls for plan badges. Add an opt-in Preview Actions mode to Back Button that shows Directorist Edit and Continue links on a listing owner's preview.
+-- Add native single listing controls for identity and review actions, an aligned contact layout, a map section with marker controls, video cover and playback, a compact Business Hours card, a compact review presentation, an Amenities Grid for listing tags and a grid layout for related listings.
+-- Add an optional display order, a lightbox and a corrected final column line to listing galleries.
+-- Improve the archive filter with grouped sections, a compact mobile header, balanced actions, a centered desktop dialog that keeps focus, a responsive side drawer, checkbox options and price input controls.
+-- Add a compact responsive Archive Header toolbar with native icon image options, and a full viewport option with matching zoom and close controls for archive maps.
+-- Rework the Homepage Search filter dialog with a compact header, grouped sections, balanced actions, a framed phone overlay and correct focus. Add a spacious option panel and responsive field styles, honor native field padding and Divi global colors, add inline responsive actions and submit icon media, and make the date field accessible.
+-- Show live response and verification metrics in Author Profile statistics. Use approved review totals for ratings, add value and label text controls, and add an Unavailable Author message for explicit author routes that cannot be resolved.
+-- Add a native row gap and a rounded embedded map layout for listing cards, a responsive cover height for grid card images, a favorite icon media option and native text styling in rebuilt cards.
+-- Add native disclosures to the FAQ module.
+-- Add native order and navigation controls to the category carousel and native layout controls to the All Locations carousel. Restore grouped All Locations previews in the Visual Builder.
+-- Add native labels and arrow media to pagination.
+-- Show Core's locked Directorist AI action in the Divi 5 toolbar while the AI plugin is inactive.
+-- Build releases from a verified production base with reproducible ZIPs, SHA256SUMS and tag integrity checks.
+
 -- Version 1.1.11, November 23, 2026
 =====================================
 -- Enable Directorist AI layout generation and contextual editing across Divi 5.x. Read available row presets from the installed Divi editor.
