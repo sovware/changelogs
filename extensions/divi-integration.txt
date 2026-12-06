@@ -1,6 +1,12 @@
 Directorist - Divi Integration
 =====================================
 
+-- Version 1.1.13, December 6, 2026
+=====================================
+-- Fix the unstyled header and page flash on the first load after Divi rebuilds its CSS cache, such as after saving a page or Theme Builder layout.
+-- Keep the Homepage Search category field steady while the page loads: show the field placeholder from the first paint and match the final text and dropdown arrow position.
+-- Add a sans-serif fallback font to Homepage Search fields so their text no longer flashes in a serif font while the web font loads.
+
 -- Version 1.1.11, November 23, 2026
 =====================================
 -- Enable Directorist AI layout generation and contextual editing across Divi 5.x. Read available row presets from the installed Divi editor.
