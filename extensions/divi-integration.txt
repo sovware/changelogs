@@ -1,6 +1,12 @@
 Directorist - Divi Integration
 =====================================
 
+-- Version 1.1.14, December 13, 2026
+=====================================
+-- Install and activate eligible Directorist extensions directly from the template import dialog.
+-- Show Connect Account for missing subscription extensions when signed out, and View Extension when the connected account lacks access.
+-- Install and activate FormGent from WordPress.org inside the dialog. Keep extension actions working after FormGent activation.
+
 -- Version 1.1.13, December 6, 2026
 =====================================
 -- Fix the unstyled header and page flash on the first load after Divi rebuilds its CSS cache, such as after saving a page or Theme Builder layout.

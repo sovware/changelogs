@@ -2,6 +2,12 @@ Directorist - Gutenberg Integration
 
 =====================================
 
+-- Version 1.0.5, Dec 13, 2026
+=====================================
+-- Install and activate eligible Directorist extensions directly from the template import dialog.
+-- Show Connect Account for missing subscription extensions when signed out, and View Extension when the connected account lacks access.
+-- Install and activate FormGent from WordPress.org inside the dialog. Keep extension actions working after FormGent activation.
+
 -- Version 1.0.3, Nov 24, 2026
 =====================================
 -- Fixed: Imported WordPress starter pages now use the destination dashboard link and website address.

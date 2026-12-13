@@ -2,6 +2,12 @@ Directorist - Elementor Integration
 
 =====================================
 
+-- Version 1.0.10, Dec 13, 2026
+=====================================
+-- Install and activate eligible Directorist extensions directly from the template import dialog.
+-- Show Connect Account for missing subscription extensions when signed out, and View Extension when the connected account lacks access.
+-- Install and activate FormGent from WordPress.org inside the dialog. Keep extension actions working after FormGent activation.
+
 -- Version 1.0.5, Nov 29, 2026
 =====================================
 -- Fixed: Elementor website imports now resume from the last saved checkpoint after a timeout or temporary request failure.
