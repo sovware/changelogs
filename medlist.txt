@@ -1,3 +1,8 @@
+= 0.1.10-dev - December 14, 2026 =
+* Fixed the Author Profile menu page so it shows the imported demo author and doctor listings.
+* Removed five standalone listing view pages from the demo. Grid, List and Map remain available on All Doctors.
+* Includes the mobile Sort by alignment fix from 0.1.9-dev.
+
 = 0.1.1-dev - November 25, 2026 =
 * Restored free lifetime demo pricing access for all nine bundled doctors.
 * Preserved original demo access when listings are duplicated.
