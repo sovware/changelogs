@@ -1,6 +1,11 @@
 Directorist - Advanced Review
 =====================================
 
+-- Version 1.0.6, Dec 14, 2026
+=====================================
+-- Fix: show one icon on each Helpful and No button in reviews and replies
+-- Fix: keep the selected icon and helpful count in sync when visitors change reactions
+
 -- Version 1.0.4, Sep 14, 2026
 =====================================
 -- Fix: review summary and empty-state text translation
