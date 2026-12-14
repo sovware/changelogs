@@ -2,6 +2,13 @@ Directorist - Gutenberg Integration
 
 =====================================
 
+-- Version 1.0.6, Dec 14, 2026
+=====================================
+-- Preserve saved Homepage Search templates, thumbnail dimensions and listing visibility. Restore listing cards on the default Author Profile page.
+-- Improve search and filter controls, responsive pagination, category and location cards, and listing counts in native tabs.
+-- Improve Gutenberg map previews, editor selection and save state, and single-listing map and contact controls.
+-- Add opt-in phone links, listing verification badges through Claim Listing, and the next appointment badge and calendar handoff with Booking 3.3.1.
+
 -- Version 1.0.5, Dec 13, 2026
 =====================================
 -- Install and activate eligible Directorist extensions directly from the template import dialog.
