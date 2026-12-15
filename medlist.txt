@@ -1,3 +1,8 @@
+= 1.0.0 - December 15, 2026 =
+* First stable release of the dMedList doctor directory block theme.
+* Aligned the rating and review count on doctor profiles and synced the optional demo with 15 fictional doctor profiles.
+* Added the native Claim Now button for eligible profiles when Claim Listing is active and Directorist Gutenberg 1.0.7 or later is installed.
+
 = 0.1.10-dev - December 14, 2026 =
 * Fixed the Author Profile menu page so it shows the imported demo author and doctor listings.
 * Removed five standalone listing view pages from the demo. Grid, List and Map remain available on All Doctors.
