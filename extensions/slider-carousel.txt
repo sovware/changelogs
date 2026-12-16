@@ -1,6 +1,11 @@
 Listings Slider & Carousel
 =====================================
 
+-- Version 2.2.2, Dec 16, 2026
+=====================================
+-- Fixed Slider initialization in the WPBakery Frontend Editor.
+-- Prevented duplicate slider and thumbnail initialization when the editor re-renders shortcode content.
+
 -- Version 1.6.3, Oct 03, 2022
 =====================================
 -- Add : Icon Compatibility issue with directorist
