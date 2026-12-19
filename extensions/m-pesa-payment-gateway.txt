@@ -1,5 +1,9 @@
 Directorist - M-Pesa Payment Gateway
 =====================================
+-- Version 1.0.2, Dec 19, 2026
+=====================================
+-- Fixed : Restored M-Pesa license updater compatibility with WpMVC 2 to prevent fatal errors in WordPress admin.
+
 -- Version 1.0.1 Oct 1, 2026
 =====================================
 -- Added : License-aware automatic plugin updates through Easy Digital Downloads Software Licensing.
