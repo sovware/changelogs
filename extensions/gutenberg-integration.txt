@@ -2,6 +2,12 @@ Directorist - Gutenberg Integration
 
 =====================================
 
+-- Version 1.0.8, Dec 19, 2026
+=====================================
+-- Added an Icon Gap control to adjust the spacing between the icon and title in the Contact Owner Form header.
+-- The Single Listing Map block now respects the listing’s Hide Map setting. When enabled, the block hides the map, its address, and the Get Directions link.
+-- Long author website links now wrap on narrow screens in Author Profile and Single Listing layouts.
+
 -- Version 1.0.7, Dec 15, 2026
 =====================================
 -- Restore the native Claim Now button on eligible listings using the Gutenberg Claim Listing block.
