@@ -1,6 +1,12 @@
 Booking (Reservation & Appointment)
 =====================================
 
+-- Version 3.3.2, Dec 19, 2026
+=====================================
+-- Fix: Show supported placeholders in Booking email templates and render booking dates and times in notifications.
+-- Fix: Open All Bookings → Pending from the listing owner’s waiting-booking email.
+-- Compatibility: Requires PHP 7.4 or newer and Directorist Core 8.8.0 or newer.
+
 -- Version 3.3.1, Dec 13, 2026
 =====================================
 -- Add: Next-appointment availability for integrations and date preselection in the native Booking calendar.
