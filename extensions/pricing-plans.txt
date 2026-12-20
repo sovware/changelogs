@@ -1,6 +1,13 @@
 Pricing Plans
 =====================================
 
+-- Version 4.3.2, Dec 20, 2026
+=====================================
+-- Fix : Listing uploaders now honor pricing plan image limits, including for guest submissions.
+-- Add : Administrators can assign pricing plans to users and listings through Directorist MCP.
+-- Update : Pricing Plans now requires Directorist 8.13.2 or newer.
+
+
 -- Version 4.3.1, Dec 05, 2026
 =====================================
 -- Add : An optional setting that exempts administrators' own listings from pricing plans.
