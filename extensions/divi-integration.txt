@@ -1,6 +1,16 @@
 Directorist - Divi Integration
 =====================================
 
+-- Version 1.2.0, December 20, 2026
+=====================================
+-- Add Divi Events modules for calendars, schedules, event listing cards and RSVPs. Keep the selected event date when sorting, searching or paging through results.
+-- Add Instant Results to Homepage Search Loop and expose it in Divi Theme Builder search settings. Improve responsive search field spacing, labels and appointment controls.
+-- Add responsive Map Popup Card Spacing for archive listing cards, plus responsive map viewport sizing and inset controls.
+-- Add design controls for listing cards in Grid, List and Map views, including cover sizing, price labels, ratings, bookmarks and booking actions.
+-- Add responsive category chip wrapping, separate count badge styling and category grid row spacing. Preserve category styles through pagination.
+-- Add responsive Entrance Animation controls and improve Divi Visual Builder previews for nested directory modules and listing-card templates.
+-- Improve single-listing maps, reviews and metadata controls, and add Grid and Show All options for linked directory listings.
+
 -- Version 1.1.14, December 13, 2026
 =====================================
 -- Install and activate eligible Directorist extensions directly from the template import dialog.
